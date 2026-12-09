@@ -1,0 +1,169 @@
+<!DOCTYPE html> <!--申明是html5的文档-->
+<html>
+    <head>
+        <meta charset="utf-8">
+        <meta name="author" content="zhangsan">
+        <meta name="keywords" content="古诗，诗词，历史，文化">
+        <title>古诗词网</title>
+        <link href="css/style.css" rel="stylesheet" type="text/css"/>
+        <style>
+            h1{
+                font-family: "宋体";
+                color: #0000FF;
+            }
+            nav ul li{
+                list-style-type: none;
+                float:left;
+                margin:10px;
+                padding:5px;
+            }
+
+            nav ul{
+                float:left;
+                margin-left:200px;
+                padding:0px;
+            }
+
+            nav form{
+                float: right;
+                margin: 10px;
+                padding: 5px;
+            }
+        </style>
+    </head>
+    <body>
+        <header>
+            <img src="assets/images/古诗词网.山水.jpg" width="1920px" height="500px" alt="古诗词网.山水"/>
+            <p><a href="login.html">登录/注册</a></p>
+        </header>
+        <nav aria-label="主导航">
+            <ul>
+                <li><a href="index.html" target="_self">首页</a></li>
+                <li><a href="tangshi.html" target="_self">唐诗</a></li>
+                <li><a href="songci.html" target="_self">宋词</a></li>
+                <li><a href="yuanqu.html" target="_self">元曲</a></li>
+            </ul>
+            <form action="#" method="get">
+                <input type="text" name="search" placeholder="请输入搜索内容" />
+                <button type="submit">搜索</button>
+            </form>
+        </nav>
+        <main align="center">
+            <div id="content" style="background-color:#f3b706;height:100%;width:80%;float:left;" align="center"> 
+                <div id="daily" style="background-color:#ffdd00;height:70%;width:100%;float:left;" align="center">
+                    <h1 style="color:rgb(253, 0, 0);font-family:楷体;font-size:40px;">每日推荐：古诗两首</h1>
+                 <h2>《春晓》</h2>
+                 <h3>孟浩然</h3>
+                 <p>春眠不觉晓，处处闻啼鸟。<br/>夜来风雨声，花落知多少。</p>
+                 <h2>《咏鹅》</h2>
+                 <h3>骆宾王</h3>
+                 <p>鹅鹅鹅，曲项向天歌。<br/>白毛浮绿水，红掌拨清波。</p>
+
+                 <hr/>
+                 <p>注释：<br>1.这首诗描写了春天的景色和<strong>鸟鸣声</strong>，表达了作者对春天的喜爱之情。</p>
+                 <p>2.骆宾王是<b>唐代</b>著名诗人。与王勃、杨炯、卢照邻并称“<i>初唐四杰</i>”，约640年出生在婺州义乌（今浙江义乌）人，其诗文辞华美，尤擅骈文，讨武曌檄《代李敬业讨武曌檄》锋芒毕露。 曾任临海丞，后随徐敬业起兵反武，兵败后下落成谜（一说被杀，一说遁入空门）。</p>
+                 <p>3.这首诗描写了鹅的型态和动作，表达了作者对鹅的喜爱之情。</p>
+                </div>
+                <div id="bibei"style="background: color #f0f6d7;;height:100%;width:100%;float:left;" align="center">
+                    <table rules="group" frame="hsides">
+                        <caption>古诗词必背50首</caption>
+                        <thead>
+                           <tr>
+                             <th>古诗名</th>
+                             <th>作者</th>
+                             <th>朝代</th>
+                             <th>推荐指数</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                           <tr>
+                                <td>《春晓》</td>
+                                <td>孟浩然</td> 
+                                <td>【唐】</td>
+                             <td>★</td>
+                            </tr>
+                            <tr>
+                                <td>《咏鹅》</td>
+                                <td>骆宾王</td>
+                                <td>【唐】</td>
+                                <td>★★★</td>
+                                </tr>
+                            <tr>
+                                <td>《青玉案》</td>
+                                <td>辛弃疾</td>
+                                <td>【宋】</td>
+                                <td>★</td>
+                            </tr>
+                        </tbody>
+                        <tfoot>
+                            <tr>
+                                <td>总计50首，共2000字</td>
+                            </tr>
+                        </tfoot>
+                    </table>
+                </div>
+            </div>
+            <div id="menu" style="background-color:#f4cc06;height:100%;width:20%;float:left;">
+                <h1>古诗词分类</h1>
+                <style>
+                    ul li{
+                        list-style-type: none;
+                    }
+                </style>
+                <ul>
+                    <li>写花
+                        <ul>
+                            <li>春天
+                                <ul>
+                                  <li>芍药</li>
+                                  <li>牡丹</li>
+                                </ul>
+                            </li>
+                            <li>夏天
+                                <ul>
+                                    <li>荷花</li>
+                                    <li>月季</li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </li>
+                    <li>写鸟</li>
+                    <li>写景</li>
+                    <li>写人</li>
+                </ul>
+                <ul>
+                    <li>咏志</li>
+                    <li>咏物</li>
+                    <li>咏史</li>
+                    <li>咏怀</li>
+                </ul>
+                <ol type="1" reversed>
+                    <li>先秦</li>
+                    <li>两汉</li>
+                    <li>魏晋</li>
+                    <li>南北朝</li>
+                    <li>隋唐</li>
+                    <li>五代</li>
+                    <li>宋</li>
+                    <li>元</li>
+                    <li>明</li>
+                    <li>清</li>
+                </ol>
+            </div>
+        </main>
+        <footer align="center">
+            <hr/>
+            <a href="#">
+                <img src="assets/images/点击返回顶部.png" width="380px" height="80px" alt="logo"/>
+            </a>
+            <p>
+                <button type="button" class="video-button">点赞</button>
+                <button type="button" class="video-button">转发</button>
+                <button type="button" class="video-button">收藏</button>
+            </p>
+            <p>
+                联系方式：180********<br><a href="https://snevc.cn/" target="_blank">友情链接：遂宁工程职业学院</a>
+            </p>
+        </footer>
+    </body>
+</html>

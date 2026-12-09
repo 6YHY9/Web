@@ -1,0 +1,11 @@
+/* 正文样式 */
+p{
+    font-family:宋体;
+    color:rgb(80, 2, 2);
+}
+
+/* 故事标题的样式 */
+h2{
+    font-family:宋体;
+    color:blue;
+}
